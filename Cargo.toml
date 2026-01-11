@@ -1,0 +1,12 @@
+[package]
+name = "xr_gsplat_test"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bevy = "0.17.3"
+bevy_gaussian_splatting = "6.0.0"
+bevy_mod_openxr = { version = "0.4.0", features = ["window_support"] }
+bevy_mod_xr = "0.4.0"
+openxr = "0.19"
+schminput = { version = "0.4.0", features = ["xr"] }
